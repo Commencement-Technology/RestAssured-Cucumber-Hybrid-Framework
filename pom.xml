@@ -26,7 +26,7 @@
         <wiremock.version>3.2.0</wiremock.version>
         <dbunit.version>2.7.2</dbunit.version>
         <spring.test.dbunit.version>1.3.0</spring.test.dbunit.version>
-        <postgres.version>42.6.0</postgres.version>
+        <postgres.version>42.7.11</postgres.version>
         <json.schema.validator>5.2.0</json.schema.validator>
         <log4j.core.version>2.19.0</log4j.core.version>
         <log4j.slf4j.impl.version>2.19.0</log4j.slf4j.impl.version>
